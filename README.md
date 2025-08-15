@@ -1,4 +1,5 @@
 # mcp-server-tidb
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/c4pt0r/mcp-server-tidb)](https://archestra.ai/mcp-catalog/c4pt0r__mcp-server-tidb)
 
 MCP server implementation for TiDB (serverless) database.
 
