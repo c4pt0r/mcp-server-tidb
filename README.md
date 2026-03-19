@@ -1,5 +1,7 @@
 # mcp-server-tidb
 
+[![Python](https://img.shields.io/badge/python-3.x-blue)](https://www.python.org/) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE) [![MCPAmpel](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/c4pt0r/mcp-server-tidb.json)](https://mcpampel.com/repo/c4pt0r/mcp-server-tidb)
+
 MCP server implementation for TiDB (serverless) database.
 
 ## Prerequisites
